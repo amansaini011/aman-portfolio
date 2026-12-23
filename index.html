@@ -1,323 +1,978 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Aman Saini | WordPress & Shopify Developer</title>
-
-<!-- SPEED: faster connection to icon CDNs -->
-<link rel="preconnect" href="https://cdn.simpleicons.org" crossorigin>
-<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-
-<!-- SPEED: preload first project images -->
-<link rel="preload" as="image" href="poonami-shopify.png" fetchpriority="high">
-<link rel="preload" as="image" href="poonami-shopify1.png">
-
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Harsh Raj — Shopify Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
-<!-- ICON SPRITE -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="i-check" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></symbol>
-  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
-  <symbol id="i-layers" viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></symbol>
-  <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></symbol>
-  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></symbol>
-  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></symbol>
-  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
-  <symbol id="i-tool" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
-  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
-  <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></symbol>
-  <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></symbol>
-  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
-</svg>
+  <!-- NAVBAR -->
+  <header class="navbar-wrap">
+    <nav class="navbar container">
+      <a href="#" class="logo">
+        <span class="logo-badge">HR</span>
+        <span class="logo-text">Harsh Raj</span>
+      </a>
 
-<header class="nav">
-  <a href="#home" class="logo">Aman<span>.</span></a>
-  <button class="burger" id="burger" aria-label="Menu">☰</button>
-  <nav id="menu">
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#services">Services</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
-    <a href="#contact" class="btn btn-sm">Hire Me</a>
-  </nav>
-</header>
-
-<main>
-  <!-- HERO -->
-  <section id="home" class="hero container">
-    <div class="hero-text reveal">
-      <span class="pill"><i class="dot"></i>Hi, I'm</span>
-      <h1>Aman <span class="grad">Saini</span></h1>
-      <h2>WordPress &amp; Shopify <br><span class="grad">Developer</span></h2>
-      <p class="lead">I build modern websites and online stores that help businesses grow online. Clean code, creative design and user-friendly experience.</p>
-      <div class="actions">
-        <a href="#projects" class="btn">View My Projects →</a>
-        <a href="#contact" class="btn btn-ghost">Contact Me</a>
-      </div>
-
-      <p class="follow">Follow me</p>
-      <div class="hero-social">
-        <a href="https://github.com/your-id" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i"><use href="#i-github"/></svg></a>
-        <a href="https://www.linkedin.com/in/aman-saini10/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="i"><use href="#i-linkedin"/></svg></a>
-        <a href="https://www.facebook.com/amansaini.saini.1069" target="_blank" rel="noopener" aria-label="Facebook"><svg class="i"><use href="#i-facebook"/></svg></a>
-      </div>
-    </div>
-
-    <div class="hero-img reveal">
-      <div class="stage">
-        <span class="orb o1"></span><span class="orb o2"></span>
-
-        <div class="browser">
-          <div class="br-top">
-            <i class="d r"></i><i class="d y"></i><i class="d g"></i>
-            <span class="url"><svg class="i"><use href="#i-lock"/></svg>yourstore.com</span>
-          </div>
-          <div class="br-body">
-            <div class="shop-nav"><b></b><span></span><span></span><span></span><em></em></div>
-            <div class="shop-hero">
-              <div>
-                <h5>New Collection</h5>
-                <p>Up to 40% off this season</p>
-                <span class="sh-btn">Shop Now</span>
-              </div>
-              <div class="sh-art"></div>
-            </div>
-            <div class="shop-grid">
-              <div class="prod"><div class="pimg p1"></div><span></span><b></b></div>
-              <div class="prod"><div class="pimg p2"></div><span></span><b></b></div>
-              <div class="prod"><div class="pimg p3"></div><span></span><b></b></div>
-            </div>
-          </div>
-        </div>
-
-        <div class="logo-badge lb1">
-          <img src="https://cdn.simpleicons.org/shopify/95BF47" alt="Shopify logo" onerror="this.outerHTML='<b style=&quot;color:#95bf47;font-size:2rem&quot;>S</b>'">
-        </div>
-        <div class="logo-badge lb2">
-          <img src="https://cdn.simpleicons.org/wordpress/21759B" alt="WordPress logo" onerror="this.outerHTML='<b style=&quot;color:#21759b;font-size:2rem&quot;>W</b>'">
-        </div>
-
-        <div class="fcard fc1"><img class="fi-img" src="https://cdn.simpleicons.org/shopify/95BF47" alt="Shopify logo"></div>
-        <div class="fcard fc2"><img class="fi-img" src="https://cdn.simpleicons.org/wordpress/21759B" alt="WordPress logo"></div>
-        <div class="fcard fc3"><svg class="i"><use href="#i-check"/></svg>Responsive</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- STATS -->
-  <section class="container stats reveal">
-    <div><i class="si"><svg class="i"><use href="#i-clock"/></svg></i><b data-count="2" data-suf="+">0</b><span>Years Experience</span></div>
-    <div><i class="si"><svg class="i"><use href="#i-layers"/></svg></i><b data-count="10" data-suf="+">0</b><span>Projects Completed</span></div>
-    <div><i class="si"><svg class="i"><use href="#i-briefcase"/></svg></i><b data-count="10" data-suf="+">0</b><span>Happy Clients</span></div>
-    <div><i class="si"><svg class="i"><use href="#i-heart"/></svg></i><b data-count="92" data-suf="%">0</b><span>Satisfaction</span></div>
-  </section>
-
-  <!-- ABOUT -->
-  <section id="about" class="container about">
-    <div class="about-text reveal">
-      <p class="tag small">● MY INTRODUCTION</p>
-      <h3 class="title">About <span class="grad">Me</span></h3>
-      <p class="lead">Hi! I'm <strong>Aman Saini</strong>, a dedicated WordPress &amp; Shopify Developer based in India with over 2 years of hands-on experience in building fast, secure, and revenue-driven web solutions.</p>
-      <p class="about-desc">My expertise lies at the intersection of clean custom coding and modern e-commerce architecture. Whether creating lightweight custom WordPress themes from scratch, configuring high-converting WooCommerce stores, or engineering custom Shopify Liquid sections with seamless Ajax functionalities — I bridge the gap between aesthetic design and technical performance.</p>
-      <p class="about-desc">I prioritize writing scalable code without reliance on bloated plugins or slow page-builder scripts. Every store and site I develop is rigorously tested for cross-device responsiveness, mobile-first UX, Core Web Vitals, and 90+ Google PageSpeed benchmarks to maximize conversion rates and search rankings.</p>
-      <div class="about-highlights">
-        <span class="badge">✓ Clean &amp; Modular Code</span>
-        <span class="badge">✓ Conversion Rate Focused</span>
-        <span class="badge">✓ PageSpeed Score</span>
-      </div>
-      <a href="#contact" class="btn">Let's Work Together →</a>
-    </div>
-
-    <div class="about-card reveal">
-      <h4 class="ac-title">What I Do</h4>
-      <ul class="checklist">
-        <li><svg class="i"><use href="#i-check"/></svg>Shopify 2.0 Theme Development &amp; Liquid Customization</li>
-        <li><svg class="i"><use href="#i-check"/></svg>Custom Shopify Sections, Mega Menus &amp; Storefront UI</li>
-        <li><svg class="i"><use href="#i-check"/></svg>Ajax Cart Drawer, Product Variants &amp; Quick-Buy Flows</li>
-        <li><svg class="i"><use href="#i-check"/></svg>Shopify App Integration, Automation &amp; Page Builders</li>
-        <li><svg class="i"><use href="#i-check"/></svg>WordPress Custom Theme &amp; Plugin Customization</li>
-        <li><svg class="i"><use href="#i-check"/></svg>WooCommerce Store Setup, Checkout &amp; Payment Gateways</li>
-        <li><svg class="i"><use href="#i-check"/></svg>Elementor, Divi &amp; Gutenberg Block Customization</li>
-        <li><svg class="i"><use href="#i-check"/></svg>Custom Post Types, ACF (Advanced Custom Fields) &amp; Shortcodes</li>
-        <li><svg class="i"><use href="#i-check"/></svg>WordPress Security, Backup &amp; Bug Fixing</li>
-        <li><svg class="i"><use href="#i-check"/></svg>Speed Optimization &amp; Core Web Vitals</li>
-        <li><svg class="i"><use href="#i-check"/></svg>100% Mobile Responsive &amp; Cross-Browser Compatibility</li>
+      <ul class="nav-links">
+        <li><a href="#work">Work</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
-    </div>
-  </section>
 
-  <!-- SKILLS -->
-  <section id="skills" class="container">
-    <h3 class="title">My Skills &amp; <span class="grad">Tech Stack</span></h3>
-    <p class="sub">Technologies I work with to build amazing websites and web applications.</p>
-    <div class="tiles">
-      <div class="tile reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" alt="HTML5 logo" loading="lazy" onerror="this.outerHTML='<b style=&quot;--c:#e44d26&quot;>5</b>'"><span>HTML5</span></div>
-      <div class="tile reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" alt="CSS3 logo" loading="lazy" onerror="this.outerHTML='<b style=&quot;--c:#2965f1&quot;>3</b>'"><span>CSS3</span></div>
-      <div class="tile reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" alt="JavaScript logo" loading="lazy" onerror="this.outerHTML='<b style=&quot;--c:#f7df1e&quot;>JS</b>'"><span>JavaScript</span></div>
-      <div class="tile reveal"><img src="https://cdn.simpleicons.org/wordpress/21759B" alt="WordPress logo" loading="lazy" onerror="this.outerHTML='<b style=&quot;--c:#21759b&quot;>W</b>'"><span>WordPress</span></div>
-      <div class="tile reveal"><img src="https://cdn.simpleicons.org/shopify/95BF47" alt="Shopify logo" loading="lazy" onerror="this.outerHTML='<b style=&quot;--c:#95bf47&quot;>S</b>'"><span>Shopify</span></div>
-      <div class="tile reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/php/php-original.svg" alt="PHP logo" loading="lazy" onerror="this.outerHTML='<b style=&quot;--c:#777bb4&quot;>php</b>'"><span>PHP</span></div>
-      <div class="tile reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mysql/mysql-original.svg" alt="MySQL logo" loading="lazy" onerror="this.outerHTML='<b style=&quot;--c:#00758f&quot;>SQL</b>'"><span>MySQL</span></div>
-      <div class="tile reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" alt="Git &amp; GitHub logo" loading="lazy" onerror="this.outerHTML='<b style=&quot;--c:#f05033&quot;>Git</b>'"><span>Git &amp; GitHub</span></div>
-      <div class="tile reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/figma/figma-original.svg" alt="Figma logo" loading="lazy" onerror="this.outerHTML='<b style=&quot;--c:#a259ff&quot;>F</b>'"><span>Figma</span></div>
-      <div class="tile reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vscode/vscode-original.svg" alt="VS Code logo" loading="lazy" onerror="this.outerHTML='<b style=&quot;--c:#007acc&quot;>VS</b>'"><span>VS Code</span></div>
-      <div class="tile reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" alt="React logo" loading="lazy" onerror="this.outerHTML='<b style=&quot;--c:#61dafb&quot;>R</b>'"><span>React</span></div>
-      <div class="tile reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap logo" loading="lazy" onerror="this.outerHTML='<b style=&quot;--c:#7952b3&quot;>B</b>'"><span>Bootstrap</span></div>
-    </div>
-  </section>
-
-  <!-- SERVICES -->
-  <section id="services" class="container">
-    <h3 class="title">My <span class="grad">Services</span></h3>
-    <p class="sub">What I can do for you.</p>
-    <div class="grid4">
-      <article class="card reveal">
-        <div class="ico"><img src="https://cdn.simpleicons.org/wordpress/21759B" alt="WordPress logo" loading="lazy"></div>
-        <h4>WordPress Development</h4>
-        <p>Custom themes, WooCommerce, plugins, speed and security optimization.</p>
-      </article>
-      <article class="card reveal">
-        <div class="ico"><img src="https://cdn.simpleicons.org/shopify/95BF47" alt="Shopify logo" loading="lazy"></div>
-        <h4>Shopify Development</h4>
-        <p>Store setup, Liquid customization, apps integration, product &amp; checkout setup.</p>
-      </article>
-      <article class="card reveal">
-        <div class="ico"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/figma/figma-original.svg" alt="Figma logo" loading="lazy"></div>
-        <h4>Web Design</h4>
-        <p>Modern responsive design with clean UI/UX, mobile-first layouts and branding.</p>
-      </article>
-      <article class="card reveal">
-        <div class="ico"><svg class="i"><use href="#i-tool"/></svg></div>
-        <h4>Website Maintenance</h4>
-        <p>Speed boosts, malware cleanup, regular updates, bug fixes and support.</p>
-      </article>
-    </div>
-  </section>
-
-  <!-- PROJECTS -->
-  <section id="projects" class="container">
-    <div class="head-row">
-      <div>
-        <h3 class="title">Featured <span class="grad">Projects</span></h3>
-        <p class="sub">Some of my recent work and client projects.</p>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme" title="Toggle Light/Dark Mode">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        </button>
+        <a href="#contact" class="btn btn-lime btn-sm">Let's talk</a>
       </div>
-      <a href="#" class="viewall">View All Projects →</a>
-    </div>
-    <div class="filters">
-      <button class="active" data-f="all">All</button>
-      <button data-f="wordpress">WordPress</button>
-      <button data-f="shopify">Shopify</button>
-      <button data-f="design">Web Design</button>
-    </div>
+    </nav>
+  </header>
 
-    <div class="grid3" id="projectGrid">
-      <!-- First 3 images: NO lazy loading (load immediately) -->
-      <article class="card project reveal" data-c="shopify">
-        <div class="thumb"><img src="poonami-shopify.png" alt="Poonami Shopify Store" decoding="async" fetchpriority="high"></div>
-        <h4>Shopify Store – Project 1</h4>
-        <small class="ptag">E-COMMERCE</small>
-        <p>Modern e-commerce store with custom Liquid sections, ajax cart and smooth UX.</p>
-        <a href="#">View Project →</a>
-      </article>
-      <article class="card project reveal" data-c="shopify">
-        <div class="thumb"><img src="poonami-shopify1.png" alt="Poonami Shopify Store" decoding="async" fetchpriority="high"></div>
-        <h4>Shopify Store – Project 2</h4>
-        <small class="ptag">E-COMMERCE</small>
-        <p>Modern e-commerce store with custom Liquid sections, ajax cart and smooth UX.</p>
-        <a href="#">View Project →</a>
-      </article>
-      <article class="card project reveal" data-c="shopify">
-        <div class="thumb"><img src="poonami-shopify2.png" alt="Poonami Shopify Store" decoding="async"></div>
-        <h4>Shopify Store – Project 3</h4>
-        <small class="ptag">E-COMMERCE</small>
-        <p>Modern e-commerce store with custom Liquid sections, ajax cart and smooth UX.</p>
-        <a href="#">View Project →</a>
-      </article>
-      <!-- Remaining images: lazy, but script.js prefetches them in background -->
-      <article class="card project reveal" data-c="shopify">
-        <div class="thumb"><img src="poonami-shopify3.png" alt="Poonami Shopify Store" loading="lazy" decoding="async"></div>
-        <h4>Shopify Store – Project 4</h4>
-        <small class="ptag">E-COMMERCE</small>
-        <p>Modern e-commerce store with custom Liquid sections, ajax cart and smooth UX.</p>
-        <a href="#">View Project →</a>
-      </article>
-      <article class="card project reveal" data-c="wordpress">
-        <div class="thumb"><img src="wordpress.png" alt="WordPress Website" loading="lazy" decoding="async"></div>
-        <h4>WordPress Website</h4>
-        <small class="ptag">WEBSITE</small>
-        <p>Professional website built with custom WordPress features and fast loading.</p>
-        <a href="#">View Project →</a>
-      </article>
-      <article class="card project reveal" data-c="design">
-        <div class="thumb"><img src="portfolio.png" alt="Aman Portfolio Website" loading="lazy" decoding="async"></div>
-        <h4>Portfolio Website</h4>
-        <small class="ptag">PERSONAL</small>
-        <p>Personal portfolio with modern interactive UI, smooth animations, and clean code.</p>
-        <a href="#">View Project →</a>
-      </article>
-    </div>
-  </section>
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero container">
+      <div class="hero-grid">
+        <div class="hero-left">
+          <div class="status-pill">
+            <span class="dot-green"></span>
+            Shopify Developer at Briskcoders
+          </div>
 
-  <!-- CONTACT -->
-  <section id="contact" class="container contact reveal">
-    <p class="tag small">● LET'S CONNECT</p>
-    <h3 class="title">Get In <span class="grad">Touch</span></h3>
-    <p class="sub">Have a project in mind? Let's talk about it.</p>
+          <h1 class="hero-title">
+            I build Shopify<br />
+            stores that are<br />
+            <span class="serif-accent">fast, custom</span> &amp;<br />
+            built to scale.
+          </h1>
 
-    <div class="contact-grid">
-      <div class="contact-left">
-        <div class="info">
-          <a href="mailto:rohitsaini941145@gmail.com">
-            <span><svg class="i"><use href="#i-mail"/></svg></span>
-            <div><small>Email</small>amansaini2974@gmail.com</div>
-          </a>
-          <div class="infobox">
-            <span><svg class="i"><use href="#i-pin"/></svg></span>
-            <div><small>Location</small>India</div>
+          <p class="hero-desc">
+            Custom themes, Checkout UI Extensions, Shopify apps, integrations and performance work for brands across the US, UK and Australia. Clean Liquid and JavaScript for stores that have to look good and load fast.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#work" class="btn btn-lime">See my work &rarr;</a>
+            <a href="#" class="btn btn-outline">Download résumé &darr;</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <div class="stat-val">100+</div>
+              <div class="stat-label">Production stores</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-val">3+</div>
+              <div class="stat-label">Years on Shopify</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-val">2023</div>
+              <div class="stat-label">Building since</div>
+            </div>
           </div>
         </div>
 
-        <p class="follow">Connect with me</p>
-        <div class="social">
-          <a href="https://www.linkedin.com/in/aman-saini10/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="i"><use href="#i-linkedin"/></svg><em>LinkedIn</em></a>
-          <a href="https://www.facebook.com/amansaini.saini.1069" target="_blank" rel="noopener" aria-label="Facebook"><svg class="i"><use href="#i-facebook"/></svg><em>Facebook</em></a>
-          <a href="https://github.com/your-id" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i"><use href="#i-github"/></svg><em>GitHub</em></a>
+        <div class="hero-right">
+          <div class="code-card">
+            <div class="floating-badge badge-top-right">
+              <span class="dot-green"></span> Core Web Vitals
+            </div>
+            <div class="code-header">
+              <div class="window-dots">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="code-tabs">
+                <span class="tab active">product-img.liquid</span>
+                <span class="tab">Checkout.tsx</span>
+              </div>
+            </div>
+            <pre class="code-body"><code><span class="c-muted">{% comment %} LCP image: explicit dimensions, priority, 0-second JS {% endcomment %}</span>
+<span class="c-purple">{{</span> <span class="c-blue">section.settings.image</span>
+  | <span class="c-yellow">image_url</span>: width: <span class="c-orange">1600</span>
+  | <span class="c-yellow">image_tag</span>:
+    widths: <span class="c-green">'400, 800, 1200, 1600'</span>,
+    sizes: <span class="c-green">'100vw'</span>,
+    fetchpriority: <span class="c-green">'high'</span>,
+    loading: <span class="c-green">'eager'</span>
+<span class="c-purple">}}</span>
+
+<span class="c-muted">{% comment %} CSS everything below the fold arrives 1st {% endcomment %}</span>
+<span class="c-pink">&lt;script</span> <span class="c-yellow">src</span>=<span class="c-green">"{{ 'section.js' | asset_url }}"</span> <span class="c-yellow">defer</span><span class="c-pink">&gt;&lt;/script&gt;</span></code></pre>
+
+            <div class="floating-badge badge-bottom-left">
+              <span class="tag-icon">&lt;/&gt;</span> Checkout UI Extensions
+            </div>
+          </div>
         </div>
       </div>
 
-      <form id="contactForm" class="form" novalidate>
-        <div class="two">
-          <input type="text" name="name" placeholder="Your Name" required>
-          <input type="email" name="email" placeholder="Your Email" required>
-        </div>
-        <select name="service" required>
-          <option value="" disabled selected>Select a Service</option>
-          <option>WordPress Development</option>
-          <option>Shopify Development</option>
-          <option>Web Design</option>
-          <option>Website Maintenance</option>
-          <option>Other</option>
-        </select>
-        <input type="text" name="subject" placeholder="Subject">
-        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
-        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-        <button type="submit" class="btn">Send Message →</button>
-        <p id="formMsg" class="formmsg" role="status"></p>
-      </form>
+      <div class="scroll-indicator">
+        <a href="#work" class="scroll-circle" aria-label="Scroll down">&darr;</a>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee-wrap">
+      <div class="marquee-track">
+        <span>Shopify 2.0</span><span class="dot">&bull;</span>
+        <span>Liquid</span><span class="dot">&bull;</span>
+        <span>Checkout UI Extensions</span><span class="dot">&bull;</span>
+        <span>Storefront API</span><span class="dot">&bull;</span>
+        <span>Admin API</span><span class="dot">&bull;</span>
+        <span>GraphQL</span><span class="dot">&bull;</span>
+        <span>Shopify 2.0</span><span class="dot">&bull;</span>
+        <span>Liquid</span><span class="dot">&bull;</span>
+        <span>Checkout UI Extensions</span><span class="dot">&bull;</span>
+        <span>Storefront API</span><span class="dot">&bull;</span>
+        <span>Admin API</span><span class="dot">&bull;</span>
+        <span>GraphQL</span><span class="dot">&bull;</span>
+      </div>
     </div>
-  </section>
-</main>
 
-<footer>
-  <span class="logo">Aman<span>.</span></span>
-  <small>© <span id="year"></span> Aman Saini. All rights reserved.</small>
-</footer>
+    <!-- 01 / SELECTED WORK -->
+    <section id="work" class="section container">
+      <div class="section-eyebrow">01 / SELECTED WORK</div>
+      <h2 class="section-title">Projects I've <span class="serif-accent">shipped.</span></h2>
+      <p class="section-subtitle">Key builds for clients in the US and UK, from a theme built from scratch to a Polaris app and checkout extensions.</p>
 
-<script src="script.js" defer></script>
+      <div class="projects-grid">
+        <!-- Project 1: Full Width Split -->
+        <article class="project-card project-split">
+          <div class="project-visual">
+            <div class="browser-mockup">
+              <div class="browser-bar">
+                <div class="b-dots"><span></span><span></span><span></span></div>
+                <div class="b-url"></div>
+              </div>
+              <div class="mockup-content theme-mockup">
+                <div class="mk-nav">
+                  <div class="mk-logo"></div>
+                  <div class="mk-links"><span></span><span></span><span></span></div>
+                </div>
+                <div class="mk-hero">
+                  <div class="mk-hero-text">
+                    <div class="mk-line lg"></div>
+                    <div class="mk-line md"></div>
+                    <div class="mk-btn"></div>
+                  </div>
+                  <div class="mk-hero-img"></div>
+                </div>
+                <div class="mk-cards">
+                  <div class="mk-box"></div>
+                  <div class="mk-box"></div>
+                  <div class="mk-box"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-kicker">CUSTOM THEME &middot; US CLIENT</div>
+            <h3 class="project-name">Custom Shopify Theme for an eCommerce Store</h3>
+            <p class="project-desc">A custom theme built from scratch to lift conversions and online sales with a better UI and UX. I led the frontend development, animations and mobile responsiveness, and advised the team on UI best practices.</p>
+            <div class="project-meta">
+              <div><span class="meta-label">TEAM</span><strong>4 people</strong></div>
+              <div><span class="meta-label">DURATION</span><strong>4 months</strong></div>
+              <div><span class="meta-label">MY ROLE</span><strong>Frontend lead</strong></div>
+            </div>
+            <div class="tags-row">
+              <span class="tag">Liquid</span>
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">jQuery</span>
+            </div>
+            <a href="#contact" class="project-link">Ask me about this build &nearr;</a>
+          </div>
+        </article>
+
+        <!-- Project 2 & 3: 2-Column -->
+        <div class="projects-two-col">
+          <article class="project-card project-vertical">
+            <div class="project-visual">
+              <div class="browser-mockup">
+                <div class="browser-bar">
+                  <div class="b-dots"><span></span><span></span><span></span></div>
+                  <div class="b-url">admin.shopify.com/apps</div>
+                </div>
+                <div class="mockup-content app-mockup">
+                  <div class="app-sidebar">
+                    <div class="app-s-item active"></div>
+                    <div class="app-s-item"></div>
+                    <div class="app-s-item"></div>
+                  </div>
+                  <div class="app-main">
+                    <div class="app-stats">
+                      <div class="app-stat-box"></div>
+                      <div class="app-stat-box"></div>
+                      <div class="app-stat-box"></div>
+                    </div>
+                    <div class="app-table">
+                      <div class="app-row"></div>
+                      <div class="app-row"></div>
+                      <div class="app-row"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-kicker">SHOPIFY APP &middot; US CLIENT</div>
+              <h3 class="project-name">Product Inventory Management App</h3>
+              <p class="project-desc">A Shopify app built from scratch for managing product inventory, including the full frontend UI and a responsive Polaris admin.</p>
+              <div class="project-meta">
+                <div><span class="meta-label">TEAM</span><strong>2 people</strong></div>
+                <div><span class="meta-label">DURATION</span><strong>3 months</strong></div>
+              </div>
+              <div class="tags-row">
+                <span class="tag">React.js</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">Polaris</span>
+                <span class="tag">Admin API</span>
+              </div>
+              <a href="#contact" class="project-link">Ask me about this build &nearr;</a>
+            </div>
+          </article>
+
+          <article class="project-card project-vertical">
+            <div class="project-visual">
+              <div class="browser-mockup">
+                <div class="browser-bar">
+                  <div class="b-dots"><span></span><span></span><span></span></div>
+                  <div class="b-url">store-launch.co.uk</div>
+                </div>
+                <div class="mockup-content pdp-mockup">
+                  <div class="pdp-img-area">
+                    <div class="pdp-circle"></div>
+                  </div>
+                  <div class="pdp-details">
+                    <div class="pdp-title"></div>
+                    <div class="pdp-price">$490.00</div>
+                    <div class="pdp-swatches"><span></span><span></span><span></span></div>
+                    <div class="pdp-atc">ADD TO CART</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-kicker">STORE LAUNCH &middot; UK CLIENT</div>
+              <h3 class="project-name">Fast-Track eCommerce Store Launch</h3>
+              <p class="project-desc">A complete Shopify store designed and built in 1.5 weeks to get the client online. I analysed the functional spec, built mockups with the designer and developed the store end-to-end.</p>
+              <div class="project-meta">
+                <div><span class="meta-label">TEAM</span><strong>2 people</strong></div>
+                <div><span class="meta-label">DURATION</span><strong>1.5 weeks</strong></div>
+              </div>
+              <div class="tags-row">
+                <span class="tag">Liquid</span>
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">jQuery</span>
+              </div>
+              <a href="#contact" class="project-link">Ask me about this build &nearr;</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Project 4: Full Width Split Reversed -->
+        <article class="project-card project-split">
+          <div class="project-info">
+            <div class="project-kicker">CHECKOUT EXTENSIONS</div>
+            <h3 class="project-name">Checkout UI Extensions</h3>
+            <p class="project-desc">Custom checkout extensions that add upsells, custom fields, banners and validation messages directly inside Shopify checkout, in the highlighted spots of the preview.</p>
+            <div class="project-meta">
+              <div><span class="meta-label">BUILT FOR</span><strong>Shopify checkout</strong></div>
+              <div><span class="meta-label">AT</span><strong>Briskcoders</strong></div>
+            </div>
+            <div class="tags-row">
+              <span class="tag">Checkout UI Extensions</span>
+              <span class="tag">React</span>
+              <span class="tag">GraphQL</span>
+              <span class="tag">Shopify CLI</span>
+            </div>
+            <a href="#contact" class="project-link">Ask me about this build &nearr;</a>
+          </div>
+          <div class="project-visual">
+            <div class="browser-mockup">
+              <div class="browser-bar">
+                <div class="b-dots"><span></span><span></span><span></span></div>
+                <div class="b-url">checkout.shopify.com</div>
+              </div>
+              <div class="mockup-content checkout-mockup">
+                <div class="chk-left">
+                  <div class="chk-banner ext-highlight">Custom Banner / Validation</div>
+                  <div class="chk-input"></div>
+                  <div class="chk-input half"></div>
+                  <div class="chk-field ext-highlight-blue">Custom Delivery Field</div>
+                </div>
+                <div class="chk-right">
+                  <div class="chk-item"></div>
+                  <div class="chk-upsell ext-highlight-green">Checkout Upsell Block + Add</div>
+                  <div class="chk-total"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- LIVE STORES WORKED ON -->
+      <div class="live-stores-wrap">
+        <div class="live-stores-left">
+          <h3>Live stores I've worked on</h3>
+          <p>A selection from 100+ production stores across the US, UK and Australia. Click any store to visit it.</p>
+        </div>
+        <div class="live-stores-grid">
+          <a href="https://heavyplay.com" target="_blank" rel="noreferrer" class="store-row"><span class="s-num">01</span><span class="s-url">heavyplay.com</span><span class="s-arr">&nearr;</span></a>
+          <a href="https://iggywoo.com" target="_blank" rel="noreferrer" class="store-row"><span class="s-num">02</span><span class="s-url">iggywoo.com</span><span class="s-arr">&nearr;</span></a>
+          <a href="https://refinebq.com" target="_blank" rel="noreferrer" class="store-row"><span class="s-num">03</span><span class="s-url">refinebq.com</span><span class="s-arr">&nearr;</span></a>
+          <a href="https://murphysdiesel.com" target="_blank" rel="noreferrer" class="store-row"><span class="s-num">04</span><span class="s-url">murphysdiesel.com</span><span class="s-arr">&nearr;</span></a>
+          <a href="https://elcarteltastings.com" target="_blank" rel="noreferrer" class="store-row"><span class="s-num">05</span><span class="s-url">elcarteltastings.com</span><span class="s-arr">&nearr;</span></a>
+          <a href="https://pneumatape.com" target="_blank" rel="noreferrer" class="store-row"><span class="s-num">06</span><span class="s-url">pneumatape.com</span><span class="s-arr">&nearr;</span></a>
+          <a href="https://husbandpillow.com" target="_blank" rel="noreferrer" class="store-row"><span class="s-num">07</span><span class="s-url">husbandpillow.com</span><span class="s-arr">&nearr;</span></a>
+          <a href="https://hiscorner.com" target="_blank" rel="noreferrer" class="store-row"><span class="s-num">08</span><span class="s-url">hiscorner.com</span><span class="s-arr">&nearr;</span></a>
+          <a href="https://neendi.com" target="_blank" rel="noreferrer" class="store-row"><span class="s-num">09</span><span class="s-url">neendi.com</span><span class="s-arr">&nearr;</span></a>
+          <a href="https://luckyjoesgarage.com" target="_blank" rel="noreferrer" class="store-row"><span class="s-num">10</span><span class="s-url">luckyjoesgarage.com</span><span class="s-arr">&nearr;</span></a>
+          <a href="https://littlebesnursery.com.au" target="_blank" rel="noreferrer" class="store-row"><span class="s-num">11</span><span class="s-url">littlebesnursery.com.au</span><span class="s-arr">&nearr;</span></a>
+          <a href="https://dreamoutdoorliving.life" target="_blank" rel="noreferrer" class="store-row"><span class="s-num">12</span><span class="s-url">dreamoutdoorliving.life</span><span class="s-arr">&nearr;</span></a>
+          <a href="https://strongtheorysystems.com" target="_blank" rel="noreferrer" class="store-row"><span class="s-num">13</span><span class="s-url">strongtheorysystems.com</span><span class="s-arr">&nearr;</span></a>
+          <a href="https://dogfordog.com" target="_blank" rel="noreferrer" class="store-row"><span class="s-num">14</span><span class="s-url">dogfordog.com</span><span class="s-arr">&nearr;</span></a>
+          <a href="https://edibleblooms.com.au" target="_blank" rel="noreferrer" class="store-row"><span class="s-num">15</span><span class="s-url">edibleblooms.com.au</span><span class="s-arr">&nearr;</span></a>
+          <a href="https://tackleworld.com.au" target="_blank" rel="noreferrer" class="store-row"><span class="s-num">16</span><span class="s-url">tackleworld.com.au</span><span class="s-arr">&nearr;</span></a>
+          <a href="https://duracraftsfurniture.com" target="_blank" rel="noreferrer" class="store-row"><span class="s-num">17</span><span class="s-url">duracraftsfurniture.com</span><span class="s-arr">&nearr;</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / SERVICES -->
+    <section id="services" class="section container">
+      <div class="section-eyebrow">02 / SERVICES</div>
+      <h2 class="section-title">What I can <span class="serif-accent">help</span> you with.</h2>
+      <p class="section-subtitle">From custom themes to Checkout UI Extensions, on the storefront and behind it.</p>
+
+      <div class="services-list">
+        <div class="service-row">
+          <div class="srv-num">01</div>
+          <div class="srv-content">
+            <h3>Shopify Theme Development</h3>
+            <p>Custom themes and sections built with Liquid, HTML, CSS and JavaScript, responsive from the first line.</p>
+          </div>
+          <div class="srv-tags">
+            <span class="tag">Shopify 2.0</span>
+            <span class="tag">Custom sections</span>
+            <span class="tag">Templates</span>
+            <span class="tag">Product &amp; collection pages</span>
+            <span class="tag">Cart</span>
+          </div>
+        </div>
+
+        <div class="service-row">
+          <div class="srv-num">02</div>
+          <div class="srv-content">
+            <h3>Custom Storefront Functionality</h3>
+            <p>Features built around how your store actually sells, not off-the-shelf templates.</p>
+          </div>
+          <div class="srv-tags">
+            <span class="tag">Cart drawers</span>
+            <span class="tag">Product bundles</span>
+            <span class="tag">Upsells</span>
+            <span class="tag">Quantity discounts</span>
+            <span class="tag">Dynamic features</span>
+          </div>
+        </div>
+
+        <div class="service-row">
+          <div class="srv-num">03</div>
+          <div class="srv-content">
+            <h3>Checkout UI Extensions <span class="badge-focus">CURRENT FOCUS</span></h3>
+            <p>Checkout UI Extensions that add upsells, custom fields, banners and validations inside Shopify checkout. I build them every day at Briskcoders.</p>
+          </div>
+          <div class="srv-tags">
+            <span class="tag">Upsells</span>
+            <span class="tag">Custom fields</span>
+            <span class="tag">Banners</span>
+            <span class="tag">Validations</span>
+            <span class="tag">Thank you extensions</span>
+          </div>
+        </div>
+
+        <div class="service-row">
+          <div class="srv-num">04</div>
+          <div class="srv-content">
+            <h3>Shopify App Development</h3>
+            <p>Custom and private Shopify apps with React.js, Node.js and Polaris, built on the Admin and Storefront APIs.</p>
+          </div>
+          <div class="srv-tags">
+            <span class="tag">React.js</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">Polaris</span>
+            <span class="tag">GraphQL</span>
+            <span class="tag">Admin API</span>
+          </div>
+        </div>
+
+        <div class="service-row">
+          <div class="srv-num">05</div>
+          <div class="srv-content">
+            <h3>Performance Optimization</h3>
+            <p>Better loading performance and Core Web Vitals without giving up the look of the store.</p>
+          </div>
+          <div class="srv-tags">
+            <span class="tag">LCP &amp; FCP</span>
+            <span class="tag">WebP &amp; AVIF</span>
+            <span class="tag">Responsive images</span>
+            <span class="tag">Lazy loading</span>
+            <span class="tag">Render-blocking fixes</span>
+          </div>
+        </div>
+
+        <div class="service-row">
+          <div class="srv-num">06</div>
+          <div class="srv-content">
+            <h3>App &amp; Third-party Integrations</h3>
+            <p>Connecting and customising third-party apps and services so they fit the theme and work reliably.</p>
+          </div>
+          <div class="srv-tags">
+            <span class="tag">B2B Wholesale</span>
+            <span class="tag">Klaviyo</span>
+            <span class="tag">Judge.me</span>
+            <span class="tag">Recharge</span>
+            <span class="tag">Payments</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / PERFORMANCE -->
+    <section class="section container">
+      <div class="perf-box">
+        <div class="perf-left">
+          <div class="section-eyebrow">03 / PERFORMANCE</div>
+          <h2 class="section-title">Fast stores <span class="serif-accent">sell</span> better.</h2>
+          <p class="perf-desc">I go through a store's loading path resource by resource: what blocks rendering, what the LCP image is waiting on, and what can load later. Then I fix it without changing how the store looks.</p>
+
+          <div class="perf-checks">
+            <div class="check-item"><span class="check-icon">&check;</span> LCP &amp; FCP optimization</div>
+            <div class="check-item"><span class="check-icon">&check;</span> WebP / AVIF &amp; responsive image sizing</div>
+            <div class="check-item"><span class="check-icon">&check;</span> Image loading priority</div>
+            <div class="check-item"><span class="check-icon">&check;</span> CSS &amp; JavaScript optimization</div>
+            <div class="check-item"><span class="check-icon">&check;</span> Render-blocking resources</div>
+            <div class="check-item"><span class="check-icon">&check;</span> Lazy loading below the fold</div>
+          </div>
+
+          <a href="#contact" class="btn btn-lime">Get a speed review</a>
+        </div>
+
+        <div class="perf-right">
+          <div class="waterfall-card" id="waterfallCard">
+            <div class="wf-header">
+              <span>Page load waterfall (illustrative)</span>
+              <div class="wf-toggle">
+                <button type="button" class="wf-btn" data-mode="before">Before</button>
+                <button type="button" class="wf-btn active" data-mode="after">After</button>
+              </div>
+            </div>
+
+            <div class="wf-rows" id="wfRows">
+              <div class="wf-row">
+                <span class="wf-label">document</span>
+                <div class="wf-track"><div class="wf-bar bar-html" style="--start: 0%; --w-after: 18%; --w-before: 24%;"></div></div>
+              </div>
+              <div class="wf-row">
+                <span class="wf-label">theme.css</span>
+                <div class="wf-track"><div class="wf-bar bar-css" style="--start: 16%; --w-after: 16%; --w-before: 34%;"></div></div>
+              </div>
+              <div class="wf-row">
+                <span class="wf-label">vendors.js</span>
+                <div class="wf-track"><div class="wf-bar bar-js" style="--start: 56%; --w-after: 22%; --w-before: 46%; --s-before: 22%;"></div></div>
+              </div>
+              <div class="wf-row">
+                <span class="wf-label">fonts.woff2</span>
+                <div class="wf-track"><div class="wf-bar bar-font" style="--start: 20%; --w-after: 18%; --w-before: 30%; --s-before: 45%;"></div></div>
+              </div>
+              <div class="wf-row">
+                <span class="wf-label">hero-image</span>
+                <div class="wf-track"><div class="wf-bar bar-img" style="--start: 18%; --w-after: 26%; --w-before: 42%; --s-before: 55%;"></div></div>
+              </div>
+              <div class="wf-row">
+                <span class="wf-label">product-images</span>
+                <div class="wf-track"><div class="wf-bar bar-img-lazy" style="--start: 68%; --w-after: 24%; --w-before: 32%; --s-before: 65%;"></div></div>
+              </div>
+            </div>
+
+            <div class="wf-legend">
+              <span><i class="lg-dot bar-html"></i>HTML</span>
+              <span><i class="lg-dot bar-css"></i>CSS</span>
+              <span><i class="lg-dot bar-js"></i>JS</span>
+              <span><i class="lg-dot bar-font"></i>Font</span>
+              <span><i class="lg-dot bar-img"></i>Image</span>
+              <span><i class="lg-dot bar-block"></i>Render-blocking</span>
+            </div>
+
+            <p class="wf-note" id="wfNote">After: the LCP image gets fetch priority and a modern format, CSS is trimmed, and scripts are deferred or lazy-loaded.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 / ABOUT -->
+    <section id="about" class="section container">
+      <div class="section-eyebrow">04 / ABOUT</div>
+      <h2 class="section-title">Shopify development,<br /><span class="serif-accent">done properly.</span></h2>
+
+      <div class="about-bento">
+        <div class="bento-card bento-bio">
+          <p class="bio-lead">I'm a Shopify Developer with 3+ years of experience and 100+ production stores for brands across the US, UK and Australia. I work in Liquid, JavaScript, Shopify APIs and Checkout UI Extensions, and I'm known for clean code and hitting tight deadlines.</p>
+          <p class="bio-sub">Before Briskcoders I spent more than a year at Base2Brand Infotech building custom themes, cart drawers, product bundling and dynamic discount systems. I also integrated apps like Judge.me, Recharge and B2B wholesale solutions.</p>
+        </div>
+
+        <div class="bento-card bento-profile">
+          <div class="profile-top">
+            <span class="logo-badge lg">HR</span>
+            <h3>Harsh Raj</h3>
+            <p>Shopify Developer</p>
+          </div>
+          <div class="profile-meta">
+            <div><span>BASED IN</span><strong>Mohali, India</strong></div>
+            <div><span>LOCAL TIME</span><strong id="istClock">10:32 PM IST</strong></div>
+          </div>
+        </div>
+
+        <div class="bento-card bento-now">
+          <div class="now-pill"><span class="dot-dark"></span> NOW</div>
+          <h3>Shopify Developer</h3>
+          <p>Briskcoders Pvt. Ltd. &middot; since Jan 2025</p>
+        </div>
+
+        <div class="bento-card bento-stat">
+          <div class="b-stat-num">100+</div>
+          <div class="b-stat-label">Production Shopify stores worked on</div>
+        </div>
+
+        <div class="bento-card bento-stat">
+          <div class="b-stat-num">3+</div>
+          <div class="b-stat-label">Years as a Shopify Developer</div>
+        </div>
+
+        <div class="bento-card bento-stat">
+          <div class="b-stat-num">2</div>
+          <div class="b-stat-label">Companies as a Shopify Developer</div>
+        </div>
+
+        <div class="bento-card bento-trait">
+          <div class="trait-icon">&lt;/&gt;</div>
+          <h4>Custom, not templated</h4>
+          <p>Themes, sections and features built for each store's requirements.</p>
+        </div>
+
+        <div class="bento-card bento-trait">
+          <div class="trait-icon">&#9889;</div>
+          <h4>Performance first</h4>
+          <p>Loading, Core Web Vitals and image delivery are planned from the start.</p>
+        </div>
+
+        <div class="bento-card bento-trait">
+          <div class="trait-icon">&#128241;</div>
+          <h4>Mobile-ready</h4>
+          <p>Clean on desktop, tablet and mobile, where most shoppers browse.</p>
+        </div>
+
+        <div class="bento-card bento-trait">
+          <div class="trait-icon">&#9881;</div>
+          <h4>Problem solver</h4>
+          <p>Comfortable with complex requirements, app conflicts and custom logic.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 / APPS & INTEGRATIONS -->
+    <section class="section container">
+      <div class="section-eyebrow">05 / APPS &amp; INTEGRATIONS</div>
+      <h2 class="section-title">At home in the<br /><span class="serif-accent">Shopify ecosystem.</span></h2>
+      <p class="section-subtitle">Apps and services I've integrated and customised on production stores.</p>
+
+      <div class="apps-grid">
+        <div class="app-tile"><span class="app-abbr">KM</span><div><h4>Kwik Mini Cart</h4><span>Cart &amp; storefront</span></div></div>
+        <div class="app-tile"><span class="app-abbr">DP</span><div><h4>Digital Products</h4><span>Digital product delivery</span></div></div>
+        <div class="app-tile"><span class="app-abbr">TA</span><div><h4>Translate &amp; Adapt</h4><span>Localisation</span></div></div>
+        <div class="app-tile"><span class="app-abbr">KL</span><div><h4>Klaviyo</h4><span>Email &amp; marketing</span></div></div>
+        <div class="app-tile"><span class="app-abbr">SF</span><div><h4>Shopify Flow</h4><span>Automation</span></div></div>
+        <div class="app-tile"><span class="app-abbr">CB</span><div><h4>Checkout Blocks</h4><span>Checkout</span></div></div>
+
+        <div class="app-tile"><span class="app-abbr">CE</span><div><h4>Checkout UI Extensions</h4><span>Extensions</span></div></div>
+        <div class="app-tile"><span class="app-abbr">CS</span><div><h4>Collective Supplier</h4><span>B2B &amp; marketplace</span></div></div>
+        <div class="app-tile"><span class="app-abbr">CR</span><div><h4>Collective Retailer</h4><span>B2B &amp; marketplace</span></div></div>
+        <div class="app-tile"><span class="app-abbr">OC</span><div><h4>One Click Upsell</h4><span>Upsells &amp; conversion</span></div></div>
+        <div class="app-tile"><span class="app-abbr">GG</span><div><h4>Giveaway Gator</h4><span>Giveaways &amp; retention</span></div></div>
+        <div class="app-tile"><span class="app-abbr">AL</span><div><h4>Appstle Loyalty</h4><span>Loyalty</span></div></div>
+
+        <div class="app-tile"><span class="app-abbr">AS</span><div><h4>Appstle Subscriptions</h4><span>Subscriptions</span></div></div>
+        <div class="app-tile"><span class="app-abbr">PF</span><div><h4>Printful</h4><span>Print-on-demand</span></div></div>
+        <div class="app-tile"><span class="app-abbr">JM</span><div><h4>Judge.me</h4><span>Reviews</span></div></div>
+        <div class="app-tile"><span class="app-abbr">RC</span><div><h4>Recharge</h4><span>Subscriptions</span></div></div>
+        <div class="app-tile"><span class="app-abbr">BW</span><div><h4>B2B Wholesale</h4><span>Wholesale pricing</span></div></div>
+        <div class="app-tile"><span class="app-abbr">WL</span><div><h4>Wishlist apps</h4><span>Engagement</span></div></div>
+
+        <div class="app-tile"><span class="app-abbr">PG</span><div><h4>Payment gateways</h4><span>Checkout &amp; payments</span></div></div>
+      </div>
+    </section>
+
+    <!-- 06 / EXPERIENCE -->
+    <section id="experience" class="section container">
+      <div class="section-eyebrow">06 / EXPERIENCE</div>
+      <h2 class="section-title">Where I've <span class="serif-accent">worked.</span></h2>
+
+      <div class="exp-list">
+        <div class="exp-row">
+          <div class="exp-date">
+            <span>Jan 2025 &mdash; Present</span>
+            <span class="badge-current">current</span>
+          </div>
+          <div class="exp-body">
+            <h3>Shopify Developer</h3>
+            <div class="exp-company">Briskcoders Pvt. Ltd. &middot; Mohali</div>
+            <ul>
+              <li>Develop and customise Shopify stores for international clients with Liquid, JavaScript and Online Store 2.0 architecture.</li>
+              <li>Build Checkout UI Extensions that add upsells, custom fields, banners and validations to checkout.</li>
+              <li>Build dynamic store features with the Storefront API, Admin API and GraphQL.</li>
+              <li>Develop backend logic and app features with Node.js and React.js using Shopify Polaris.</li>
+              <li>Integrate and customise third-party Shopify apps and services.</li>
+              <li>Improve Core Web Vitals (LCP, FCP) through image optimisation, leaner CSS and JS, lazy loading and better resource priority.</li>
+            </ul>
+            <div class="tags-row">
+              <span class="tag">Liquid</span>
+              <span class="tag">Online Store 2.0</span>
+              <span class="tag">Checkout UI Extensions</span>
+              <span class="tag">GraphQL</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">React</span>
+              <span class="tag">Polaris</span>
+              <span class="tag">Core Web Vitals</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="exp-row">
+          <div class="exp-date">
+            <span>Oct 2023 &mdash; Jan 2025</span>
+          </div>
+          <div class="exp-body">
+            <h3>Shopify Developer</h3>
+            <div class="exp-company">Base2Brand Infotech Pvt. Ltd.</div>
+            <ul>
+              <li>Created and customised responsive Shopify themes tailored to each client.</li>
+              <li>Built custom features and apps: cart drawers, product bundling, upsells and dynamic discounts such as "Buy One Get One Free" and quantity-based pricing.</li>
+              <li>Integrated and customised Recharge Subscriptions, Judge.me Reviews, B2B Wholesale and Wishlist apps, plus payment gateways for a smooth checkout.</li>
+              <li>Used Liquid and the Storefront, Admin and AJAX APIs for interactive store features.</li>
+              <li>Improved SEO and page speed, working with designers, marketers and project managers to deliver end-to-end solutions.</li>
+            </ul>
+            <div class="tags-row">
+              <span class="tag">Custom themes</span>
+              <span class="tag">Cart drawers</span>
+              <span class="tag">Bundles &amp; upsells</span>
+              <span class="tag">BOGO discounts</span>
+              <span class="tag">Recharge</span>
+              <span class="tag">Judge.me</span>
+              <span class="tag">B2B Wholesale</span>
+              <span class="tag">Payment gateways</span>
+              <span class="tag">SEO &amp; speed</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="exp-row">
+          <div class="exp-date">
+            <span>Completed Jul 2023</span>
+          </div>
+          <div class="exp-body">
+            <h3>Web Designer Training</h3>
+            <div class="exp-company">B2B Campus</div>
+            <p class="exp-desc">HTML, CSS, responsive layouts and UI/UX fundamentals, with hands-on real-world projects.</p>
+            <div class="tags-row">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">Responsive design</span>
+              <span class="tag">UI/UX</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="exp-row">
+          <div class="exp-date">
+            <span>Education</span>
+          </div>
+          <div class="exp-body">
+            <h3>Bachelor of Computer Applications (BCA)</h3>
+            <div class="exp-company">DAV Institute of Engineering &amp; Technology &middot; Jalandhar, Punjab</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 / SKILLS -->
+    <section class="section container">
+      <div class="section-eyebrow">07 / SKILLS</div>
+      <h2 class="section-title">Tools of the <span class="serif-accent">trade.</span></h2>
+
+      <div class="skills-bento">
+        <div class="skills-row-2">
+          <div class="skill-box">
+            <div class="skill-label">SHOPIFY</div>
+            <div class="tags-row">
+              <span class="tag">Liquid</span>
+              <span class="tag">Online Store 2.0</span>
+              <span class="tag">Sections &amp; blocks</span>
+              <span class="tag">Metafields &amp; metaobjects</span>
+              <span class="tag">Shopify CLI</span>
+              <span class="tag">Theme customization</span>
+              <span class="tag">Theme app extensions</span>
+            </div>
+          </div>
+
+          <div class="skill-box">
+            <div class="skill-label">CHECKOUT &amp; APIS</div>
+            <div class="tags-row">
+              <span class="tag">Checkout UI Extensions</span>
+              <span class="tag">Storefront API</span>
+              <span class="tag">Admin API</span>
+              <span class="tag">GraphQL</span>
+              <span class="tag">AJAX Cart API</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills-row-3">
+          <div class="skill-box">
+            <div class="skill-label">APP DEVELOPMENT</div>
+            <div class="tags-row">
+              <span class="tag">React.js</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">Shopify Polaris</span>
+              <span class="tag">Custom &amp; private apps</span>
+            </div>
+          </div>
+
+          <div class="skill-box">
+            <div class="skill-label">FRONTEND</div>
+            <div class="tags-row">
+              <span class="tag">JavaScript (ES6+)</span>
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">jQuery</span>
+              <span class="tag">Responsive design</span>
+              <span class="tag">Animations</span>
+            </div>
+          </div>
+
+          <div class="skill-box">
+            <div class="skill-label">TOOLS</div>
+            <div class="tags-row">
+              <span class="tag">Git</span>
+              <span class="tag">GitHub</span>
+              <span class="tag">VS Code</span>
+              <span class="tag">Shopify CLI</span>
+              <span class="tag">Chrome DevTools</span>
+              <span class="tag">PageSpeed Insights</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-box">
+          <div class="skill-label">PERFORMANCE</div>
+          <div class="tags-row">
+            <span class="tag">Core Web Vitals</span>
+            <span class="tag">LCP</span>
+            <span class="tag">FCP</span>
+            <span class="tag">Image optimization</span>
+            <span class="tag">WebP / AVIF</span>
+            <span class="tag">Lazy loading</span>
+            <span class="tag">CSS &amp; JS optimization</span>
+            <span class="tag">Resource loading priority</span>
+          </div>
+        </div>
+
+        <div class="skill-box ai-box">
+          <div class="ai-left">
+            <h3>AI-assisted development</h3>
+            <p>I use AI tools to speed up theme builds, write test cases and troubleshoot faster, with the prompt engineering to get useful output.</p>
+          </div>
+          <div class="ai-right">
+            <div class="ai-card">
+              <span class="ai-dot"></span>
+              <div>
+                <strong>Claude</strong>
+                <p>Opus, Sonnet and Haiku for code generation, debugging Liquid and JS, and code review</p>
+              </div>
+            </div>
+            <div class="ai-card">
+              <span class="ai-dot"></span>
+              <div>
+                <strong>ChatGPT</strong>
+                <p>Feature planning, writing logic and documentation</p>
+              </div>
+            </div>
+            <div class="ai-card">
+              <span class="ai-dot"></span>
+              <div>
+                <strong>Gemini</strong>
+                <p>Research, content and code assistance</p>
+              </div>
+            </div>
+            <div class="ai-card">
+              <span class="ai-dot"></span>
+              <div>
+                <strong>Kimi AI</strong>
+                <p>Long-context code analysis and problem solving</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08 / PROCESS -->
+    <section class="section container">
+      <div class="section-eyebrow">08 / PROCESS</div>
+      <h2 class="section-title">How a project <span class="serif-accent">runs.</span></h2>
+
+      <div class="process-grid">
+        <div class="process-step">
+          <div class="step-num">01</div>
+          <h3>Understand</h3>
+          <p>The store, the requirements and the business goals.</p>
+        </div>
+        <div class="process-step">
+          <div class="step-num">02</div>
+          <h3>Plan</h3>
+          <p>The technical approach and the user experience.</p>
+        </div>
+        <div class="process-step">
+          <div class="step-num">03</div>
+          <h3>Build</h3>
+          <p>Theme, functionality, integrations or app.</p>
+        </div>
+        <div class="process-step">
+          <div class="step-num">04</div>
+          <h3>Test</h3>
+          <p>Responsiveness, functionality, performance and edge cases.</p>
+        </div>
+        <div class="process-step">
+          <div class="step-num">05</div>
+          <h3>Optimize</h3>
+          <p>Performance, usability and the overall store experience.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 09 / CONTACT -->
+    <section id="contact" class="section container contact-section">
+      <div class="section-eyebrow">09 / CONTACT</div>
+      <h2 class="contact-title">Have a Shopify<br />project <span class="serif-accent">in mind?</span></h2>
+      <p class="contact-sub">A custom feature, a new theme, a speed fix, an integration or ongoing development support: tell me what you need and I'll reply with next steps.</p>
+
+      <div class="email-copy-wrap">
+        <a href="mailto:harshraj8578@gmail.com" class="contact-email">harshraj8578@gmail.com</a>
+        <button class="copy-btn" id="copyEmailBtn" title="Copy email">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+        </button>
+      </div>
+
+      <div class="contact-actions">
+        <a href="https://wa.me/917987249668" target="_blank" rel="noreferrer" class="btn btn-lime">WhatsApp me</a>
+        <a href="https://linkedin.com" target="_blank" rel="noreferrer" class="btn btn-outline">LinkedIn</a>
+        <a href="#" class="btn btn-outline">Résumé (PDF)</a>
+      </div>
+
+      <div class="contact-meta">
+        <div><span>WHATSAPP</span><strong>+91 79872 49668</strong></div>
+        <div><span>LOCATION</span><strong>Mohali, India &middot; 10:32 PM IST</strong></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <p>Shopify Developer building custom, fast and scalable Shopify stores.</p>
+        <a href="#" class="back-top">Back to top &uarr;</a>
+      </div>
+      <div class="footer-cols">
+        <div>
+          <h5>SITE</h5>
+          <ul>
+            <li><a href="#work">Work</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>CONNECT</h5>
+          <ul>
+            <li><a href="#">LinkedIn &nearr;</a></li>
+            <li><a href="#">WhatsApp &nearr;</a></li>
+            <li><a href="mailto:harshraj8578@gmail.com">Email</a></li>
+            <li><a href="#">Résumé</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-wordmark">
+      Harsh <span class="serif-italic">Raj</span>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Harsh Raj. All rights reserved.</span>
+      <span>Handcrafted with HTML, CSS &amp; JavaScript.</span>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP BUTTON -->
+  <a href="https://wa.me/917987249668" target="_blank" rel="noreferrer" class="wa-float" aria-label="Chat on WhatsApp">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.453 3.484 1.313 5l-1.375 5.031 5.156-1.344c1.469.797 3.125 1.219 4.875 1.219 5.516 0 9.969-4.453 9.969-9.969s-4.453-9.906-9.969-9.906zm5.813 14.125c-.25.703-1.422 1.344-1.969 1.422-.516.078-1.156.109-1.875-.125-.438-.141-.984-.328-1.688-.641-2.969-1.281-4.906-4.297-5.047-4.484-.141-.203-1.203-1.609-1.203-3.063s.766-2.172 1.031-2.469c.266-.297.594-.375.797-.375s.391 0 .563.016c.188.016.438-.078.688.516.25.609.859 2.094.938 2.25.078.156.125.344.016.547-.094.203-.156.328-.313.5-.156.172-.328.391-.469.516-.156.156-.313.328-.141.641.188.313.813 1.344 1.75 2.172 1.203 1.078 2.219 1.406 2.531 1.563.313.156.484.125.672-.078.188-.203.781-.906.984-1.219.203-.313.422-.266.703-.156.281.109 1.797.844 2.109 1 .313.156.516.234.594.359.078.141.078.797-.172 1.5z"/></svg>
+  </a>
+
+  <script>
+    // Before / After Waterfall toggle
+    const wfButtons = document.querySelectorAll('.wf-btn');
+    const wfCard = document.getElementById('waterfallCard');
+    const wfNote = document.getElementById('wfNote');
+
+    wfButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        wfButtons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        if (btn.dataset.mode === 'before') {
+          wfCard.classList.add('mode-before');
+          wfNote.textContent = 'Before: unoptimised CSS and JS block rendering while the hero image waits in the queue.';
+        } else {
+          wfCard.classList.remove('mode-before');
+          wfNote.textContent = 'After: the LCP image gets fetch priority and a modern format, CSS is trimmed, and scripts are deferred or lazy-loaded.';
+        }
+      });
+    });
+
+    // Copy Email button
+    const copyBtn = document.getElementById('copyEmailBtn');
+    copyBtn.addEventListener('click', () => {
+      navigator.clipboard.writeText('harshraj8578@gmail.com');
+      copyBtn.style.color = 'var(--accent-green)';
+      setTimeout(() => { copyBtn.style.color = ''; }, 1500);
+    });
+
+    // Theme toggle (Light/Dark)
+    const themeToggle = document.getElementById('themeToggle');
+    themeToggle.addEventListener('click', () => {
+      document.body.classList.toggle('dark-mode');
+    });
+  </script>
 </body>
 </html>
