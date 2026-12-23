@@ -811,6 +811,8 @@ body.dark-mode .navbar-wrap {
   display: grid;
   grid-template-columns: 0.75fr 1.25fr;
   gap: 36px;
+  width: 1120px;
+    margin: auto;
 }
 
 .live-stores-left h3 {
