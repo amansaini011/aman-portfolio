@@ -1634,6 +1634,16 @@ body.dark-mode .footer-wordmark {
   .srv-tags {
     justify-content: flex-start;
   }
+  .section {
+    padding: 35px 24px;
+}
+  .live-stores-wrap {
+    margin-top: 52px;
+    
+    width: 100%;
+    margin: auto;
+    padding-inline: 20px;
+}
 }
 
 @media (max-width: 640px) {
