@@ -80,34 +80,20 @@
 
         <div class="hero-right">
           <div class="code-card">
-            <div class="floating-badge badge-top-right">
-              <span class="dot-green"></span> Core Web Vitals
-            </div>
-            <div class="code-header">
-              <div class="window-dots">
-                <span></span><span></span><span></span>
-              </div>
-              <div class="code-tabs">
-                <span class="tab active">product-img.liquid</span>
-                <span class="tab">Checkout.tsx</span>
-              </div>
-            </div>
-            <pre class="code-body"><code><span class="c-muted">{% comment %} LCP image: explicit dimensions, priority, 0-second JS {% endcomment %}</span>
-<span class="c-purple">{{</span> <span class="c-blue">section.settings.image</span>
-  | <span class="c-yellow">image_url</span>: width: <span class="c-orange">1600</span>
-  | <span class="c-yellow">image_tag</span>:
-    widths: <span class="c-green">'400, 800, 1200, 1600'</span>,
-    sizes: <span class="c-green">'100vw'</span>,
-    fetchpriority: <span class="c-green">'high'</span>,
-    loading: <span class="c-green">'eager'</span>
-<span class="c-purple">}}</span>
-
+            <div class="hero-right">
+  <div class="hero-image-wrapper">
+    <img
+      src="./poonami-shopify.png"
+      alt="Shopify Development and Core Web Vitals"
+      class="hero-custom-image"
+    >
+  </div>
+</div>
+            
 <span class="c-muted">{% comment %} CSS everything below the fold arrives 1st {% endcomment %}</span>
 <span class="c-pink">&lt;script</span> <span class="c-yellow">src</span>=<span class="c-green">"{{ 'section.js' | asset_url }}"</span> <span class="c-yellow">defer</span><span class="c-pink">&gt;&lt;/script&gt;</span></code></pre>
 
-            <div class="floating-badge badge-bottom-left">
-              <span class="tag-icon">&lt;/&gt;</span> Checkout UI Extensions
-            </div>
+            
           </div>
         </div>
       </div>
