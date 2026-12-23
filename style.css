@@ -198,7 +198,7 @@ ul {
 }
 
 .section {
-  padding: 40px 24px;
+  padding: 40px 24px!important;
 }
 
 .section-eyebrow {
